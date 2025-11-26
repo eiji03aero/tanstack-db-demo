@@ -1,0 +1,9 @@
+services:
+  workspace:
+    image: node:25.2-bookworm
+    volumes:
+      - ./:/app
+    working_dir: /app
+    ports:
+      - "28080:8080"
+    command: sh ./entry-point.sh
